@@ -1,0 +1,8 @@
+results/
+*.RData
+*.Rhistory
+*.Rproj.user/
+*.o[0-9]*
+*.e[0-9]*
+*.log
+__pycache__/
